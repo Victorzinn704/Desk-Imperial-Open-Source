@@ -1,4 +1,4 @@
-# Screenshots Publicos
+# Capturas públicas
 
 Este diretorio guarda imagens publicaveis do Desk Imperial para README, docs e portfolio tecnico.
 
@@ -13,18 +13,21 @@ Somente inclua screenshots que atendam a todos os pontos:
 - sem evidencia de incidente, falha operacional ou topologia privada;
 - com resolucao suficiente para leitura no GitHub.
 
-## Inventario atual
+## Inventário atual
 
-| Arquivo               | Superficie            | Observacao                    |
-| --------------------- | --------------------- | ----------------------------- |
-| `overview.png`        | Dashboard operacional | KPIs e ranking com dados demo |
-| `pdv-comandas.png`    | PDV / Comandas        | Kanban com comandas ficticias |
-| `salao.png`           | Salao                 | Experiencia de mesas/operacao |
-| `financeiro.png`      | Financeiro            | Indicadores financeiros demo  |
-| `portfolio.png`       | Portfolio             | Catalogo e produtos ficticios |
-| `equipe.png`          | Equipe                | Gestao de funcionarios demo   |
-| `folha-pagamento.png` | Folha de pagamento    | Massa sintetica               |
-| `calendario.png`      | Calendario comercial  | Eventos e planejamento demo   |
+Capturas feitas em 4 de dezembro de 2026 no [ambiente publicado](https://app.deskimperial.online/login) com a opção **Acessar Sessão Demo Empresa**. A captura de nova venda mostra um rascunho de pedido. As telas web usam 1440 px de largura e a captura móvel usa 414 px.
+
+| Arquivo               | Superfície            | Observação                                 |
+| --------------------- | --------------------- | ------------------------------------------ |
+| `overview.png`        | Dashboard operacional | Comandas, estoques e vendas                |
+| `pdv-comandas.png`    | PDV / Nova venda      | Catálogo e rascunho com dois itens         |
+| `salao.png`           | Salao                 | Experiencia de mesas/operacao              |
+| `financeiro.png`      | Financeiro            | Indicadores financeiros demo               |
+| `portfolio.png`       | Portfolio             | Catalogo e produtos ficticios              |
+| `equipe.png`          | Equipe                | Gestao de funcionarios demo                |
+| `folha-pagamento.png` | Folha de pagamento    | Massa sintetica                            |
+| `calendario.png`      | Calendario comercial  | Eventos e planejamento demo                |
+| `pdv-mobile.png`      | PDV móvel             | Seletor de mesas para abrir um atendimento |
 
 ## Como atualizar
 

@@ -26,14 +26,16 @@ Veja [docs/DEMO.md](./docs/DEMO.md) para instruções de acesso.
 
 ## Screenshots
 
-As telas abaixo usam massa de demonstração e não expõem clientes, chaves, infraestrutura ou dados reais.
+Capturas da interface web e móvel do [Desk Imperial publicado](https://app.deskimperial.online/login), feitas em 4 de dezembro de 2026 em uma sessão de demonstração, com dados fictícios.
 
-| Operação ao vivo                                                                    | Gestão do negócio                                                                    |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| ![Visão geral operacional do Desk Imperial](./docs/assets/screenshots/overview.png) | ![Financeiro por período no Desk Imperial](./docs/assets/screenshots/financeiro.png) |
-| ![PDV e comandas em tempo real](./docs/assets/screenshots/pdv-comandas.png)         | ![Portfólio e catálogo comercial](./docs/assets/screenshots/portfolio.png)           |
+| Operação ao vivo                                                                                                                                         | Gestão do negócio                                                                                                                                |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [![Nova venda no PDV, com dois itens no pedido de demonstração](./docs/assets/screenshots/pdv-comandas.png)](./docs/assets/screenshots/pdv-comandas.png) | [![Financeiro com receita e vendas por categoria](./docs/assets/screenshots/financeiro.png)](./docs/assets/screenshots/financeiro.png)           |
+| [![Visão geral com comandas em atendimento, estoque e vendas](./docs/assets/screenshots/overview.png)](./docs/assets/screenshots/overview.png)           | [![Catálogo com indicadores de estoque, reposição e produtos](./docs/assets/screenshots/portfolio.png)](./docs/assets/screenshots/portfolio.png) |
 
-Mais telas: [salão](./docs/assets/screenshots/salao.png), [equipe](./docs/assets/screenshots/equipe.png), [folha de pagamento](./docs/assets/screenshots/folha-pagamento.png) e [calendário](./docs/assets/screenshots/calendario.png).
+**Mais telas** · [PDV móvel](./docs/assets/screenshots/pdv-mobile.png) · [Salão](./docs/assets/screenshots/salao.png) · [Equipe](./docs/assets/screenshots/equipe.png) · [Folha de pagamento](./docs/assets/screenshots/folha-pagamento.png) · [Calendário](./docs/assets/screenshots/calendario.png)
+
+[Ver inventário e critérios de publicação](./docs/assets/screenshots/README.md).
 
 ---
 
